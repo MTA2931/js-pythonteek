@@ -105,3 +105,12 @@
 
 // =============================================================
 
+// function getData(callback) {
+//     setTimeout(() => {callback()} , 3000) // 3000ms -> 3s
+// };
+
+// function showMassage() {console.log("status: 200")};
+
+// getData(showMassage)
+
+// Output: status: 200
