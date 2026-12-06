@@ -31,12 +31,25 @@
 
 // =============================================================
 
-let students = [
-    {name: "Ali" , score: 18},
-    {name: "Sara" , score: 14},
-    {name: "Mani" , score: 17},
-    {name: "Reza" , score: 10},
-];
+// let students = [
+//     {name: "Ali" , score: 18},
+//     {name: "Sara" , score: 14},
+//     {name: "Mani" , score: 17},
+//     {name: "Reza" , score: 10},
+// ];
 
-let total = students.filter(student => student.score >= 15)
-    .map(student => student.score)
+// let total = students.filter(student => student.score >= 15)
+//     .map(student => student.score)
+
+// console.log(total)
+
+// Output: [ 18, 17 ]
+
+// =============================================================
+
+// let numbers = [1 , 2 , 3];
+// numbers.push(4);
+
+// console.log(numbers)
+
+// Output: [ 1, 2, 3, 4 ]
