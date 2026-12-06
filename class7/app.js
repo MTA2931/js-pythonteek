@@ -91,3 +91,9 @@
 // [ 1, 20, 3, 4 ]
 
 // =============================================================
+
+console.log("program running...");
+
+setTimeout(() => {console.log("status: 200")} , 3000);
+
+console.log("program shutting down")
