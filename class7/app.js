@@ -92,8 +92,16 @@
 
 // =============================================================
 
-console.log("program running...");
+// console.log("program running...");
 
-setTimeout(() => {console.log("status: 200")} , 3000);
+// setTimeout(() => {console.log("status: 200")} , 3000);
 
-console.log("program shutting down")
+// console.log("program shutting down...")
+
+// Output:
+// program running...
+// program shutting down...
+// status: 200
+
+// =============================================================
+
