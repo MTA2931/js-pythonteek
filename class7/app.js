@@ -94,7 +94,7 @@
 
 // console.log("program running...");
 
-// setTimeout(() => {console.log("status: 200")} , 3000);
+// setTimeout(() => {console.log("status: 200")} , 3000); // 3000ms -> 3s
 
 // console.log("program shutting down...")
 
