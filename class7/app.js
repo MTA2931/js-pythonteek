@@ -8,3 +8,35 @@
 // Output: js is very useful
 
 // =============================================================
+
+// let numbers = [10 , 50 , 20 , 80 , 30];
+// let max = numbers.reduce((acc , num) =>
+//     {return num > acc ? num:acc} , numbers[0]);
+
+// console.log(max)
+
+// Output: 80
+
+// =============================================================
+
+// let numbers = [1 , 2 , 2 , 3 , 1 , 2 , 4]
+// let count = numbers.reduce((acc , num) =>
+//     {acc[num] = (acc[num] || 0) + 1
+//         return acc} , {}
+// );
+
+// console.log(count)
+
+// Output: { '1': 2, '2': 3, '3': 1, '4': 1 }
+
+// =============================================================
+
+let students = [
+    {name: "Ali" , score: 18},
+    {name: "Sara" , score: 14},
+    {name: "Mani" , score: 17},
+    {name: "Reza" , score: 10},
+];
+
+let total = students.filter(student => student.score >= 15)
+    .map(student => student.score)
