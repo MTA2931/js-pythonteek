@@ -53,3 +53,18 @@
 // console.log(numbers)
 
 // Output: [ 1, 2, 3, 4 ]
+
+// =============================================================
+
+// let numbers = [1 , 2 , 3];
+// let newNumbers = numbers.concat(4);
+
+// console.log(numbers);
+// console.log(newNumbers);
+
+// Output:
+// [ 1, 2, 3 ]
+// [ 1, 2, 3, 4 ]
+
+// =============================================================
+
