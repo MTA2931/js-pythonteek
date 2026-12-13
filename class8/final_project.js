@@ -31,4 +31,8 @@ const data = [
                librarything: { rating: 4.36, reviewsCount: 1095 } } },
 ];
 
+const txt = `${title} , a book whit ${pages} pages
+written by ${author} in ${publicationDate}. 
+${hasMovieAdaptation ? "this book has a movie adaption." : "this book does not have a movie adaption."}`;
 
+console.log(txt)
