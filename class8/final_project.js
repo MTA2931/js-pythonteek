@@ -36,3 +36,7 @@ written by ${author} in ${publicationDate}.
 ${hasMovieAdaptation ? "this book has a movie adaption." : "this book does not have a movie adaption."}`;
 
 console.log(txt)
+
+function getTotalReviewCount(book) {
+  const goodreads = book.reviews?.goodreads?.reviewsCount ?? 0;
+}
